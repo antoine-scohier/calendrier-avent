@@ -18,7 +18,7 @@ $derniereCaseOuverte = ($mois === 12) ? $jourDuMois : 24;
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>🎅 Calendrier de l'Avent</h1>
+    <h1>🎅 Calendrier de l'Avent </h1>
     <p class="sous-titre">Décembre 2026</p>
 
     <div class="grille">
